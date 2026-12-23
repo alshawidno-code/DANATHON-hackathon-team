@@ -27,6 +27,16 @@ class TestHackathonRules(unittest.TestCase):
         for inputs, expected in SPECIAL_CASES:
             with self.subTest(inputs=inputs):
                 self.assertEqual(team_status(*inputs), expected)
+    
+    def test_registration_special_rules(self):
+        # Registration less than 48 hours before the event
+        self.assertFalse(can_register(3, True, 47))
+
+        # Team must include a designer
+        self.assertFalse(can_register(3, False, 48))
+
+        # Maximum valid team size
+        self.assertTrue(can_register(5, True, 48))
 
     def test_valid_team_remains_active(self):
         self.assertEqual(team_status(3, 30), "active")
