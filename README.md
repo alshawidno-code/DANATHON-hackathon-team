@@ -19,10 +19,6 @@ DANATHON is a small Python project that checks hackathon team registration rules
 ## Team
 
 - Project Owner: alshawidno-code — GitHub: https://github.com/alshawidno-code
-- Software Developer: [Add student name] — GitHub: [username]
-- QA Tester: [Add student name] — GitHub: [username]
-- QA Engineer: [Add student name] — GitHub: [username]
-
 ## Scenario rules
 
 - Each team has 3–5 members.
