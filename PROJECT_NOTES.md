@@ -72,3 +72,5 @@ Open a bug issue using the included template and label it `bug`. Create the fix 
 
 ## Part 4 — README
 The four required headings and content are in README.md. Replace the four student placeholders with the actual team names and GitHub usernames.
+
+Fix verification: Updated team_status to cancel teams when hours_since_drop >= 24.
